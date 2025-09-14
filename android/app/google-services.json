@@ -1,0 +1,106 @@
+{
+  "project_info": {
+    "project_number": "692899069813",
+    "firebase_url": "https://bajagbooking-default-rtdb.firebaseio.com",
+    "project_id": "bajagbooking",
+    "storage_bucket": "bajagbooking.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:692899069813:android:cca1c584976ab378a8dd3c",
+        "android_client_info": {
+          "package_name": "com.example.drivers"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGkZhP6ZoUdwdWVZcRVIds56_Ts-BZmzk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:692899069813:android:7ce58fa19857876ca8dd3c",
+        "android_client_info": {
+          "package_name": "com.succession.succession"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGkZhP6ZoUdwdWVZcRVIds56_Ts-BZmzk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:692899069813:android:787c27c74c7667dda8dd3c",
+        "android_client_info": {
+          "package_name": "com.example.eventmanagement"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGkZhP6ZoUdwdWVZcRVIds56_Ts-BZmzk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:692899069813:android:95ff72177d917ddaa8dd3c",
+        "android_client_info": {
+          "package_name": "com.succession.succession"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGkZhP6ZoUdwdWVZcRVIds56_Ts-BZmzk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:692899069813:android:970eb882f06c2bb4a8dd3c",
+        "android_client_info": {
+          "package_name": "com.example.users"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGkZhP6ZoUdwdWVZcRVIds56_Ts-BZmzk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
